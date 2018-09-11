@@ -1,6 +1,6 @@
 <P>(võtte punktid * (1 + 0,2 * (4 - esitamise etapp)))
 <BR>Esimene etapp - 9p</BR>
-* 
+* jkl
 * 
 <BR>Teine etapp - </BR>
 <BR>Kolmas etapp - </BR>
