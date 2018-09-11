@@ -45,12 +45,5 @@
   <li></li>
   <li></li>
 </ul></P>
-<P>Seitsmes etapp
-<ul>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
-</ul></P>
 <BR><B>Kokku - 15p +  +  +  +  +  + 72p (jooksvalt kontrollitavad) = 1 </B></BR>
 
