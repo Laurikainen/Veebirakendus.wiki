@@ -1,0 +1,1 @@
+Esimese etapi jaoks valmis tehtud asjad:
