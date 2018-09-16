@@ -43,5 +43,5 @@
 </ul></P>
 <BR><B>Kokku - 15p + 18,2p + 18p + 18p + 21,6p + 72p (jooksvalt kontrollitavad) = 162,6p </B></BR>
 
-Kui meil jääb mõni asi õige etapi ajal tegemata, siis jätame lõpust mõned asjad tegemata aga kui meil jääb midagi tegemata kuana ei jõudnud siis saame selle järgmisele etapile panna kuna meil 12p mänguruumi.
+<P>Kui saame kõik asjad õigeaegselt tehtud siis tõenäoliselt jätame viienda etapi mõne ülesande ära, sest kokku tuleb saada 150p.</P>
 
