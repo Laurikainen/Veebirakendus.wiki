@@ -43,5 +43,6 @@
 </ul></P>
 <BR><B>Kokku - 15p + 18,2p + 18p + 18p + 21,6p + 72p (jooksvalt kontrollitavad) = 162,6p </B></BR>
 
-<P>Kui saame kõik asjad õigeaegselt tehtud siis tõenäoliselt jätame viienda etapi mõne ülesande ära, sest kokku tuleb saada 150p.</P>
+
+<P><BR>Kui saame kõik asjad õigeaegselt tehtud siis tõenäoliselt jätame viienda etapi mõne ülesande ära, sest kokku tuleb saada 150p.</BR></P>
 
