@@ -26,4 +26,4 @@
     <td>6p</td> 
   </tr>
 </table>
-Kokku 15p
+<BR>Kokku 15p</BR>
