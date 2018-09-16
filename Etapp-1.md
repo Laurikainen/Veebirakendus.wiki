@@ -1,4 +1,3 @@
-<H1>Esimese etapi jaoks valmis tehtud asjad:</H1>
 <table>
   <tr>
     <th>Ülesanne</th>
