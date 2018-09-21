@@ -24,5 +24,10 @@
     <td>2.</td> 
     <td>6p</td> 
   </tr>
+  <tr>
+    <td>SSL kasutamine</td>
+    <td>5.</td> 
+    <td>12p</td> 
+  </tr>
 </table>
 <BR>Kokku 15p</BR>
