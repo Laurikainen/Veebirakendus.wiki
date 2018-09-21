@@ -1,4 +1,3 @@
-# Veebilehekülje vaated
 <BR>Unustasin parooli:</BR>
 <BR><img src=https://image.ibb.co/eTBRC9/Forgot_Password.png height="300" width="500"></BR>
 <BR>Foorum:</BR>
