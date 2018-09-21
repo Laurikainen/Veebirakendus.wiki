@@ -5,6 +5,7 @@
   <li>Prototüüp (3p)</li>
   <li>Projektiplaan (5p)</li>
   <li>Rakenduse ülesseadmine testkeskkonda (6p)</li>
+  <li>SSL kasutamine (12p)</li>
 </ul></P>
 <P><B>Teine etapp 30.09</B>
 <ul>
