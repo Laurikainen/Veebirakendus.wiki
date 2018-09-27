@@ -10,6 +10,11 @@
     <td>1,4p</td> 
   </tr>
   <tr>
+    <td>Andmete salvestamine andmebaasi</td>
+    <td>4.</td> 
+    <td>1,4p</td> 
+  </tr>
+  <tr>
     <td>Mitmekeelne kasutajaliides</td>
     <td>4.</td> 
     <td>4,2p</td> 
