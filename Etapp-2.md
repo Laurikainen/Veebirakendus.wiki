@@ -21,5 +21,5 @@
   </tr>
 </table>
 
-<BR>Andmete salvestamine andmebaasi - failis RegistrationController</BR>
+<BR><B>Andmete salvestamine andmebaasi</B> - failis RegistrationController</BR>
 <BR>Kokku </BR>
