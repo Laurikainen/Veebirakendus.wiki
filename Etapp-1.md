@@ -30,4 +30,4 @@
     <td>12p</td> 
   </tr>
 </table>
-<BR>Kokku 27p</BR>
+<BR><B>Kokku 27p</B></BR>
