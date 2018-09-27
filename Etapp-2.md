@@ -20,4 +20,6 @@
     <td>4,2p</td> 
   </tr>
 </table>
+
+<BR>Andmete salvestamine andmebaasi - failis RegistrationController</BR>
 <BR>Kokku </BR>
