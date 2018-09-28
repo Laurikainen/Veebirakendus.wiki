@@ -15,6 +15,11 @@
     <td>1,4p</td> 
   </tr>
   <tr>
+    <td>Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)</td>
+    <td>4.</td> 
+    <td>1,4p</td> 
+  </tr>
+  <tr>
     <td>Mitmekeelne kasutajaliides</td>
     <td>4.</td> 
     <td>4,2p</td> 
