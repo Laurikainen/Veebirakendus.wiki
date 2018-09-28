@@ -19,6 +19,11 @@
     <td>4.</td> 
     <td>4,2p</td> 
   </tr>
+  <tr>
+    <td>Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)</td>
+    <td>4.</td> 
+    <td>4,2p</td> 
+  </tr>
 </table>
 
 <BR><B>Andmete salvestamine andmebaasi</B> - failis RegistrationController</BR>
