@@ -38,4 +38,4 @@
 
 <BR><B>Andmete salvestamine andmebaasi</B> - failis RegistrationController</BR>
 <BR><B>Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele</B> - ajax.js, lehekülje keele muutmine, kui kasutaja vajutab vastava keele nupule 
-<BR>Kokku </BR>
+<BR>Kokku 14p</BR>
