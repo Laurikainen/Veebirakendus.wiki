@@ -50,4 +50,7 @@
 <BR><B>Andmete salvestamine andmebaasi</B> - failis RegistrationController.</BR>
 <BR><B>Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele</B> - ajax.js, lehekülje keele muutmine, kui kasutaja vajutab vastava keele nupule. Javascript on ka kasutusel failis main_page.html, google mapsi kuvamiseks.
 <BR><B>Andmebaasi andmete esitamine (sh. JOIN lause)</B> - Failis UserController.java (select/join lause) ja failis RegistrationController.java (select lause).
+<BR><B>XML-põhiste keelte kooskasutus</B> - Failis main_page.html ja ka kõikides teistes html failides peale Google kinnituse lehe</BR>
+<BR><B>Mitmekeelne kasutajaliides</B> - Failis LocaleConfig.java ja navigation.html</BR>
+<BR><B>Veebilehel sisu esitamine kaardil</B> - Failis main_page.html</BR>
 <BR><B>Kokku 19,6p</B></BR>
