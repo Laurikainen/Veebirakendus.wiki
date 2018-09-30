@@ -41,7 +41,7 @@
   <li>Automaattestid (7,2p)</li>
   <li>Jõudlustestid (7,2p)</li>
 </ul></P>
-<BR><B>Kokku - 27p + 19,6p + 18p + 18p + 21,6p + 72p (jooksvalt kontrollitavad) = 176p </B></BR>
+<BR><B>Kokku - 15p + 18,2p + 18p + 18p + 21,6p + 72p (jooksvalt kontrollitavad) = 162,6p </B></BR>
 
 
 <P><BR>Kui saame kõik asjad õigeaegselt tehtud siis tõenäoliselt jätame viienda etapi mõne ülesande ära, sest kokku tuleb saada 150p.</BR></P>
