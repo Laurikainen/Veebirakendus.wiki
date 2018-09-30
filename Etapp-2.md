@@ -15,6 +15,12 @@
     <td>1,4p</td> 
   </tr>
   <tr>
+    <td>Andmebaasi andmete esitamine (sh. JOIN lause)</td>
+    <td>4.</td> 
+    <td>1,4p</td> 
+  </tr>
+  <tr>
+  <tr>
     <td>Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)</td>
     <td>4.</td> 
     <td>1,4p</td> 
@@ -41,6 +47,7 @@
   </tr>
 </table>
 
-<BR><B>Andmete salvestamine andmebaasi</B> - failis RegistrationController</BR>
-<BR><B>Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele</B> - ajax.js, lehekülje keele muutmine, kui kasutaja vajutab vastava keele nupule 
-<BR><B>Kokku 18,2p</B></BR>
+<BR><B>Andmete salvestamine andmebaasi</B> - failis RegistrationController.</BR>
+<BR><B>Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele</B> - ajax.js, lehekülje keele muutmine, kui kasutaja vajutab vastava keele nupule. Javascript on ka kasutusel failis main_page.html, google mapsi kuvamiseks.
+<BR><B>Andmebaasi andmete esitamine (sh. JOIN lause)</B> - Failis UserController.java (select/join lause) ja failis RegistrationController.java (select lause).
+<BR><B>Kokku 19,6p</B></BR>
