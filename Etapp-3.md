@@ -5,9 +5,9 @@
     <th>Punktid</th> 
   </tr>
   <tr>
-    <td></td>
-    <td></td> 
-    <td></td> 
+    <td>Leheosade hilisem laadimine (1,2p)</td>
+    <td>4.</td> 
+    <td>1,2p</td> 
   </tr>
   <tr>
     <td></td>
@@ -30,4 +30,4 @@
     <td></td> 
   </tr>
 </table>
-<BR><B>Kokku ?p</B></BR>
+<BR><B>Kokku 1,2p</B></BR>
