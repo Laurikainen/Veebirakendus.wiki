@@ -15,9 +15,9 @@
     <td>1,2p</td> 
   </tr>
   <tr>
-    <td></td>
-    <td></td> 
-    <td></td> 
+    <td>Faililaadimisvorm</td>
+    <td>1,2p</td> 
+    <td>4</td> 
   </tr>
   <tr>
     <td></td>
@@ -33,6 +33,7 @@
 
 <BR><B>Leheosade hilisem laadimine</B> - kajastub lehel /map (failid show.js, map.js ja map.html)</BR>
 <BR><B>Agregeeritud andmete esitamine</B> - failides StatisticsRepository, IndexController ja statistics.html</BR>
+<BR><B>Faililaadimisvorm</B> - kajastub lehtedel /upload ja /picture (failid UploadForm, PictureForm, PictureRepository, PictureController, picture.html)</BR>
 <BR><B>Külastajate statistika kogumine</B> - statistics nime sisaldavates failides, peamine osa IndexControlleris</BR>
-<BR><B>Kokku 9,6p</B></BR>
+<BR><B>Kokku 10,8p</B></BR>
 
