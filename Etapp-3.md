@@ -16,8 +16,8 @@
   </tr>
   <tr>
     <td>Faililaadimisvorm</td>
-    <td>1,2p</td> 
     <td>4</td> 
+    <td>1,2p</td> 
   </tr>
   <tr>
     <td></td>
