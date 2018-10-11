@@ -5,7 +5,12 @@
     <th>Punktid</th> 
   </tr>
   <tr>
-    <td>Leheosade hilisem laadimine (1,2p)</td>
+    <td>Leheosade hilisem laadimine</td>
+    <td>4.</td> 
+    <td>1,2p</td> 
+  </tr>
+  <tr>
+    <td>Agregeeritud andmete esitamine</td>
     <td>4.</td> 
     <td>1,2p</td> 
   </tr>
@@ -20,14 +25,14 @@
     <td></td> 
   </tr>
   <tr>
-    <td></td>
-    <td></td> 
-    <td></td> 
-  </tr>
-  <tr>
-    <td></td>
-    <td></td> 
-    <td></td> 
+    <td>Külastajate statistika kogumine</td>
+    <td>4.</td> 
+    <td>7,2p</td> 
   </tr>
 </table>
-<BR><B>Kokku 1,2p</B></BR>
+
+<BR><B>Leheosade hilisem laadimine</B> - kajastub lehel /map (failid show.js, map.js ja map.html)</BR>
+<BR><B>Agregeeritud andmete esitamine</B> - failides StatisticsRepository, IndexController ja statistics.html</BR>
+<BR><B>Külastajate statistika kogumine</B> - statistics nime sisaldavates failides, peamine osa IndexControlleris</BR>
+<BR><B>Kokku 9,6p</B></BR>
+
