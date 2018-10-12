@@ -27,7 +27,7 @@
   <tr>
     <td>SSL kasutamine</td>
     <td>4.</td> 
-    <td>12p</td> 
+    <td>9,6p</td> 
   </tr>
 </table>
-<BR><B>Kokku 27p</B></BR>
+<BR><B>Kokku 24,6p</B></BR>
