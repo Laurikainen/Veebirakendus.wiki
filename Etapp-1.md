@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td>SSL kasutamine</td>
-    <td>5.</td> 
+    <td>4.</td> 
     <td>12p</td> 
   </tr>
 </table>
