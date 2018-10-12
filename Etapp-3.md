@@ -10,6 +10,11 @@
     <td>1,2p</td> 
   </tr>
   <tr>
+    <td>Javascript-ga lehel muudatuste tegemine</td>
+    <td>4.</td> 
+    <td>1,2p</td> 
+  </tr>
+  <tr>
     <td>Agregeeritud andmete esitamine</td>
     <td>4.</td> 
     <td>1,2p</td> 
@@ -31,7 +36,7 @@
   </tr>
 </table>
 
-<BR><B>Leheosade hilisem laadimine</B> - kajastub lehel /map (failid show.js, map.js ja map.html)</BR>
+<BR><B>Leheosade hilisem laadimine, javascript-ga lehel muudatuste tegemine</B> - kajastub lehel /map (failid show.js, map.js ja map.html)</BR>
 <BR><B>Agregeeritud andmete esitamine</B> - failides StatisticsRepository, IndexController ja statistics.html</BR>
 <BR><B>Faililaadimisvorm</B> - kajastub lehtedel /upload ja /user (failid UploadForm, PictureForm, PictureRepository, PictureController, user.html, UserController)</BR>
 <BR><B>Autentimine</B> - failides login.html, WebSecurityConfig</BR>
