@@ -46,5 +46,5 @@
 <BR><B>Faililaadimisvorm, interaktiivne abiinfo</B> - kajastub lehtedel /upload ja /user (failid UploadForm, PictureForm, PictureRepository, PictureController, user.html, UserController)</BR>
 <BR><B>Autentimine</B> - failides login.html, WebSecurityConfig</BR>
 <BR><B>Külastajate statistika kogumine</B> - statistics nime sisaldavates failides, peamine osa IndexControlleris</BR>
-<BR><B>Kokku 16,6p</B></BR>
+<BR><B>Kokku 17,8p</B></BR>
 
