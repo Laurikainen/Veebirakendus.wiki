@@ -15,9 +15,9 @@
     <td></td> 
   </tr>
   <tr>
-    <td></td>
-    <td></td> 
-    <td></td> 
+    <td>Otsingumootoritele optimeerimine</td>
+    <td>4.</td> 
+    <td>3p</td> 
   </tr>
   <tr>
     <td></td>
@@ -37,5 +37,5 @@
 </table>
 
 <BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis main_page.html</BR>
-<BR><B>Kokku p</B></BR>
+<BR><B>Kokku 3p</B></BR>
 
