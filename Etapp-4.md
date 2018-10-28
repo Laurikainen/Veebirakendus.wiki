@@ -36,6 +36,6 @@
   </tr>
 </table>
 
-<BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis main_page.html</BR>
+<BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis header.html</BR>
 <BR><B>Kokku 3p</B></BR>
 
