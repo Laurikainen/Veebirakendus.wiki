@@ -38,5 +38,5 @@
 
 <BR><B>Automaatteavitus</B> - Fail SendEmail, UserController, saadab teavituse kui pannakse uus profiilipilt</BR>
 <BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis header.html</BR>
-<BR><B>Kokku 3p</B></BR>
+<BR><B>Kokku 4p</B></BR>
 
