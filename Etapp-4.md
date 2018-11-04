@@ -24,11 +24,17 @@
     <td>4.</td> 
     <td>3p</td> 
   </tr>
+  <tr>
+    <td>Võrguühenduseta kasutatav vähemalt osa funktsionaalsust</td>
+    <td>4.</td> 
+    <td>3p</td> 
+  </tr>
 </table>
 
 <BR><B>Automaatteavitus</B> - Fail SendEmail, UserController, saadab teavituse kui pannakse uus profiilipilt</BR>
 <BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis header.html</BR>
 <BR><B>Andmete surumine</B> - See on tehtud failis UpdateController.java, update.js ja implementeeritud enamikes tavalistes HTML veebilehtedes, nagu näiteks main_page.html ja forum.html</BR>
+<BR><B>Võrguühenduseta kasutatav vähemalt osa funktsionaalsust</B> - Failis IndexController.java, offline.js ja enamikes html lehekülgedes. (välja arvatud user.html, upload.html, google-i html leht ja login.html). Samuti tasub märkida, et userFallback mängib selles erilist rolli, kuna see on lehekülge laadivaks iframe-iks teistele lehtedele.</BR>
 <BR><B>AJAX kasutamine</B> - AJAX-it kasutasime andmete surumist tehes, seega on funktsionaalsusega seotud kõik selles osas nimetatud failid. AJAX requeste saadetakse failis update.js.
 Me tahtsime, et veebileht teavitaks kasutajat, juhul kui uus versioon veebilehest on kasutuse ajal välja tulnud. 
 
