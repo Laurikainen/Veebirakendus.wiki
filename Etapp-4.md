@@ -30,7 +30,9 @@
 <BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis header.html</BR>
 <BR><B>Andmete surumine</B> - See on tehtud failis UpdateController.java, update.js ja implementeeritud enamikes tavalistes HTML veebilehtedes, nagu näiteks main_page.html ja forum.html</BR>
 <BR><B>AJAX kasutamine</B> - AJAX-it kasutasime andmete surumist tehes, seega on funktsionaalsusega seotud kõik selles osas nimetatud failid. AJAX requeste saadetakse failis update.js.
-Me tahtsime, et veebileht teavitaks kasutajat, juhul kui uus versioon veebilehest on kasutuse ajal välja tulnud. Programmi süsteem on selline: 
+Me tahtsime, et veebileht teavitaks kasutajat, juhul kui uus versioon veebilehest on kasutuse ajal välja tulnud. 
+
+AJAX süsteem on selline: 
 UpdateController.java genereerib uue ID iga käivitusega. Veebilehekülgedel on update.js, mis algul küsib UpdateController.java käest ID-d ja salvestab selle. Seejärel pollib ID-ga update.js UpdateController.java-t nii kaua, kuni see vastab. UpdateController aga võrdleb igas requestis ID-sid ning ainult siis, kui ID-d on erinevad, tagastab see tema enda ID. Kui peale esimest requesti update.js teeb eduka requesti, see tähendab, et ID muutus ja kasutajat teavitatakse, et veebilehte on uuendatud.</BR>
 
 <BR><B>Kokku 10p</B></BR>
