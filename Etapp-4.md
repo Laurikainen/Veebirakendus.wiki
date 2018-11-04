@@ -41,5 +41,5 @@ Me tahtsime, et veebileht teavitaks kasutajat, juhul kui uus versioon veebilehes
 AJAX süsteem on selline: 
 UpdateController.java genereerib uue ID iga käivitusega. Veebilehekülgedel on update.js, mis algul küsib UpdateController.java käest ID-d ja salvestab selle. Seejärel pollib ID-ga update.js UpdateController.java-t nii kaua, kuni see vastab. UpdateController aga võrdleb igas requestis ID-sid ning ainult siis, kui ID-d on erinevad, tagastab see tema enda ID. Kui peale esimest requesti update.js teeb eduka requesti, see tähendab, et ID muutus ja kasutajat teavitatakse, et veebilehte on uuendatud.</BR>
 
-<BR><B>Kokku 10p</B></BR>
+<BR><B>Kokku 13p</B></BR>
 
