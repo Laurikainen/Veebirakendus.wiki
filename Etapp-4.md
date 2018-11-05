@@ -34,7 +34,11 @@
 <BR><B>Automaatteavitus</B> - Fail SendEmail, UserController, saadab teavituse kui pannakse uus profiilipilt</BR>
 <BR><B>Otsingumootoritele optimiseerimine</B> - Peamine osa failis header.html</BR>
 <BR><B>Andmete surumine</B> - See on tehtud failis UpdateController.java, update.js ja implementeeritud enamikes tavalistes HTML veebilehtedes, nagu näiteks main_page.html ja forum.html</BR>
-<BR><B>Võrguühenduseta kasutatav vähemalt osa funktsionaalsust</B> - Failis IndexController.java, offline.js ja enamikes html lehekülgedes. (välja arvatud user.html, upload.html, google-i html leht ja login.html). Samuti tasub märkida, et userFallback mängib selles erilist rolli, kuna see on lehekülge laadivaks iframe-iks teistele lehtedele.</BR>
+<BR><B>Võrguühenduseta kasutatav vähemalt osa funktsionaalsust</B> - Failis IndexController.java, offline.js ja enamikes html lehekülgedes. (välja arvatud user.html, upload.html, google-i html leht ja login.html). Samuti tasub märkida, et userFallback mängib selles erilist rolli, kuna see on lehekülge laadivaks iframe-iks teistele lehtedele.
+
+Võrguühenduseta kasutatav funktsionaalsus: Viimase viie minuti jooksul või peale sisse logimist läbitud veebilehtede laadimine ja nende vahel navigeerimine. Selle alla lähevad kõik navigeeritavad leheküljed peale üleslaadimise ning kasutaja lehekülje. Samuti on JavaScript abil lisatud veebilehe title-isse võrguühenduse puudumise korral lõppu märgis (offline) ning tagatud, et kasutajale näidatakse veebilehe puudumisel veateadet. 
+
+</BR>
 <BR><B>AJAX kasutamine</B> - AJAX-it kasutasime andmete surumist tehes, seega on funktsionaalsusega seotud kõik selles osas nimetatud failid. AJAX requeste saadetakse failis update.js.
 Me tahtsime, et veebileht teavitaks kasutajat, juhul kui uus versioon veebilehest on kasutuse ajal välja tulnud. 
 
