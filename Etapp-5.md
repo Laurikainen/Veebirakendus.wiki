@@ -1,0 +1,1 @@
+Play game all on nüüd Sudoku.
