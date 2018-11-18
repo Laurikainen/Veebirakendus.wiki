@@ -5,13 +5,13 @@
     <th>Punktid</th> 
   </tr>
   <tr>
-    <td></td>
-    <td></td> 
-    <td></td> 
+    <td>CDN failide test</td>
+    <td>5.</td> 
+    <td>0.6</td> 
   </tr>
 </table>
 
-<BR><B></B> - </BR>
+<BR><B>CDN failide test</B> - Peaaegu kõikides .html failides. Erandiks on head.html, navigation.html, login.html ja Google kinnituseks loodud html fail. Enamus lehekülgi (näiteks /play_game ja /) kasutavad seda jQuery laadimiseks.</BR>
 
 
 
