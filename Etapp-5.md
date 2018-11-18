@@ -6,7 +6,7 @@
   </tr>
   <tr>
     <td>CDN failide test</td>
-    <td>5.</td> 
+    <td>4.</td> 
     <td>0.8</td> 
   </tr>
 </table>
