@@ -17,4 +17,4 @@
 
 
 
-<BR><B>Kokku 0p</B></BR>
+<BR><B>Kokku 0.6p</B></BR>
