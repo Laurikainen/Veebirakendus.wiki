@@ -11,10 +11,9 @@
 <br>Use a Content Delivery Network (CDN) -></br>
 
 <br>Add Expires headers -></br>
-<img src="https://www.upload.ee/image/9253579/chase.PNG">
+<img src="">
 
 <br>Use cookie-free domains -></br>
 
-<br>Make favicon small and cacheable -></br>
-
+<br>Make favicon small and cacheable -> parandatud</br>
 <br></br>
