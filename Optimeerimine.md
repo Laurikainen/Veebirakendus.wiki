@@ -11,7 +11,7 @@
 
 <br>Use a Content Delivery Network (CDN) -> </br>
 
-<br>Add Expires headers -> </br>
+<br>Add Expires headers -> parandatud, kasutasin KeyCDN-i</br>
 
 <br>Use cookie-free domains -></br>
 
