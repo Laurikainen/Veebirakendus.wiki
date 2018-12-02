@@ -6,8 +6,8 @@
 <img src="https://www.upload.ee/image/9253128/vrl3.png">
 <h2>Optimeerimise järgne seisund</h2>
 <br>Pingdom Tools-i poolt soovitatud parandused:</br>
-<br>Compress components with gzip -> parandatud</br>
-<br>Make favicon small and cacheable -> parandatud</br>
+<br>Compress components with gzip -> parandatud, muutis näitajat 5 punkti võrra</br>
+<br>Make favicon small and cacheable -> parandatud, koos gzip-iga</br>
 
 <br>Use a Content Delivery Network (CDN) -> </br>
 
