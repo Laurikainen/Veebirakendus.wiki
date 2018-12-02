@@ -1,7 +1,6 @@
 <h2>Optimeerimise eelne seisund</h2>
 <br>Google PageSpeed Insight:</br>
-<img src="https://www.upload.ee/image/9252977/vrl1.PNG">
-<img src="https://www.upload.ee/image/9253008/vrl2.png">
+<img src="https://www.upload.ee/image/9258599/GooglePageSpeedDesktop.png">
 <br>Pingdom:</br>
 <img src="https://www.upload.ee/image/9253128/vrl3.png">
 <h3>Pingdom Tools-i poolt soovitatud parandused:</h3>
