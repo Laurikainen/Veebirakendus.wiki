@@ -7,7 +7,7 @@
 <h2>Optimeerimise järgne seisund</h2>
 <br>Pingdom Tools-i poolt soovitatud parandused:</br>
 <br>Compress components with gzip & Make favicon small and cacheable -> parandatud, muutis näitajat 5 punkti võrra paremaks</br>
-<br>Add Expires headers & Use cookie-free domains -> parandatud, muutis näitajat paremaks 3 punkti võrra</br>
+<br>Add Expires headers & Use cookie-free domains -> parandatud, muutis näitajat 3 punkti võrra paremaks</br>
 
 <br>Use a Content Delivery Network (CDN) -> </br>
 
