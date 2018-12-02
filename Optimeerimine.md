@@ -4,6 +4,7 @@
 <br>Pingdom:</br>
 <img src="https://www.upload.ee/image/9253128/vrl3.png">
 <h3>Pingdom Tools-i poolt soovitatud parandused:</h3>
+<br>Proovisin kõiki soovitusi ka rakendada, sest nende kohta lähemalt uurides olid kõik olulised selleks, et lehe laadimiskiirust suurendada.</br>
 <br>Compress components with gzip & Make favicon small and cacheable -> parandatud, muutis näitajat 5 punkti võrra paremaks</br>
 <p>Selle saavutamiseks kirjutasin application.properties faili kolm rida, milleks olid: 
 <br>server.compression.enabled=true</br>
