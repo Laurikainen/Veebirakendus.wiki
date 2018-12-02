@@ -6,17 +6,15 @@
 <img src="https://www.upload.ee/image/9253128/vrl3.png">
 <h2>Optimeerimise järgne seisund</h2>
 <br>Pingdom Tools-i poolt soovitatud parandused:</br>
-<br>Compress components with gzip -></br>
-<img src="https://www.upload.ee/image/9253540/Gzip.PNG">
-<br>Use a Content Delivery Network (CDN) -> kasutasin Amazon CloudFare-i</br>
+<br>Compress components with gzip -> parandatud</br>
+<br>Make favicon small and cacheable -> parandatud</br>
 
-<br>Add Expires headers -> kasutasin Amazon CloudFare-i</br>
-<img src="">
+<br>Use a Content Delivery Network (CDN) -> </br>
+
+<br>Add Expires headers -> </br>
 
 <br>Use cookie-free domains -></br>
 
-<br>Make favicon small and cacheable -> parandatud</br>
-<br></br>
 <h2>Optimeerimise järgne seisund</h2>
 <br>Google PageSpeed Insight:</br>
 <img src="">
