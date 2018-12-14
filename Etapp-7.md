@@ -11,6 +11,6 @@
   </tr>
 </table>
 
-<BR><b>Päringute arvu ja mahu piiramine</b> - Wiki lehel nimega [Optimeerimine](https://github.com/Laurikainen/Veebirakendus/wiki/Jõudlustestid)</br>
+<BR><b>Päringute arvu ja mahu piiramine</b> - Wiki lehel nimega [Jõudlustestid](https://github.com/Laurikainen/Veebirakendus/wiki/Jõudlustestid)</br>
 
 <BR><B>Kokku 6p</B></BR>
