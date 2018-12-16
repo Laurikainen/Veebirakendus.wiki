@@ -1,6 +1,7 @@
 Testimiseks kasutasime - https://loadimpact.com/
 
 ## 1.test - Stress test
+### Algseadistus
 ![](https://www.upload.ee/image/9304306/vrl1.PNG)
 ![](https://www.upload.ee/image/9304308/vrl2.PNG)
 ## 2.test - Soak test
