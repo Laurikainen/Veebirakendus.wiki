@@ -34,7 +34,7 @@ Kasutajaid - 50
 ### Algseadistus
 ![](https://www.upload.ee/image/9304374/vrl7.PNG)
 ### Tulemused
-![](https://www.upload.ee/image/9304405/vrl8.PNG)
+![](https://www.upload.ee/image/9312192/load.PNG)
 ### Kokkuvõte
 Kasutajaid - 50
 <br>Kestus - 3 min</br>
