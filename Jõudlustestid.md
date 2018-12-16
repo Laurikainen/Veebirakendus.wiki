@@ -6,25 +6,37 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Tulemused
 ![](https://www.upload.ee/image/9304308/vrl2.PNG)
 ### Kokkuvõte
+Kasutajaid - 50
+Kestus - 3 min
 Keskmine ooteaeg - 
-
+Keskmiselt tehti päringuid - 
 ## 2.test - Soak test
 ### Algseadistus
 ![](https://www.upload.ee/image/9304342/vrl5.PNG)
 ### Tulemused
 ![](https://www.upload.ee/image/9304373/vrl6.PNG)
 ### Kokkuvõte
-
+Kasutajaid - 50
+Kestus - 3 min
+Keskmine ooteaeg - 
+Keskmiselt tehti päringuid - 
 ## 3.test - Spike test
 ### Algseadistus
 ![](https://www.upload.ee/image/9304310/vrl3.PNG)
 ### Tulemused
 ![](https://www.upload.ee/image/9304341/vrl4.PNG)
 ### Kokkuvõte
-
+Kasutajaid - 50
+Kestus - 3 min
+Keskmine ooteaeg - 
+Keskmiselt tehti päringuid - 
 ## 4.test - Load test
 ### Algseadistus
 ![](https://www.upload.ee/image/9304374/vrl7.PNG)
 ### Tulemused
 ![](https://www.upload.ee/image/9304405/vrl8.PNG)
 ### Kokkuvõte
+Kasutajaid - 50
+Kestus - 3 min
+Keskmine ooteaeg - 
+Keskmiselt tehti päringuid - 
