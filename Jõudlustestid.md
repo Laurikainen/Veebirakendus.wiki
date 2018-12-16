@@ -24,11 +24,11 @@ Kasutajaid - 50
 ### Algseadistus
 ![](https://www.upload.ee/image/9304310/vrl3.PNG)
 ### Tulemused
-![](https://www.upload.ee/image/9304341/vrl4.PNG)
+![](https://www.upload.ee/image/9312261/spike.PNG)
 ### Kokkuvõte
 Kasutajaid - 50
 <br>Kestus - 3 min</br>
-<br>Keskmine ooteaeg - </br>
+<br>Keskmine ooteaeg - 108 ms</br>
 <br>Keskmiselt tehti päringuid - </br>
 ## 4.test - Load test
 ### Algseadistus
@@ -38,5 +38,5 @@ Kasutajaid - 50
 ### Kokkuvõte
 Kasutajaid - 50
 <br>Kestus - 3 min</br>
-<br>Keskmine ooteaeg - </br>
+<br>Keskmine ooteaeg - 154 ms</br>
 <br>Keskmiselt tehti päringuid - </br>
