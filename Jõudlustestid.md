@@ -4,7 +4,7 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Algseadistus
 ![](https://www.upload.ee/image/9304306/vrl1.PNG)
 ### Tulemused
-![](https://www.upload.ee/image/9304308/stress.PNG)
+![](https://www.upload.ee/image/9312745/stress.PNG)
 ### Kokkuvõte
 Kasutajaid - 50
 <br>Kestus - 3 min</br>
