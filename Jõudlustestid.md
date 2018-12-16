@@ -1,6 +1,6 @@
 Testimiseks kasutasime - https://loadimpact.com/
 
-## 1.test - Stress test
+## 1.test - Stress test (/play_game)
 ### Algseadistus
 ![](https://www.upload.ee/image/9304306/vrl1.PNG)
 ### Tulemused
@@ -8,7 +8,7 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Kokkuvõte
 Kasutajaid - 50
 <br>Kestus - 3 min</br>
-<br>Keskmine ooteaeg - </br>
+<br>Keskmine ooteaeg - 26 ms</br>
 ## 2.test - Soak test
 ### Algseadistus
 ![](https://www.upload.ee/image/9304342/vrl5.PNG)
