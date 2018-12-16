@@ -13,11 +13,11 @@ Kasutajaid - 50
 ### Algseadistus
 ![](https://www.upload.ee/image/9304342/vrl5.PNG)
 ### Tulemused
-![](https://www.upload.ee/image/9304373/soak.PNG)
+![](https://www.upload.ee/image/9312598/soak.PNG)
 ### Kokkuvõte
 Kasutajaid - 50
 <br>Kestus - 3 min</br>
-<br>Keskmine ooteaeg - </br>
+<br>Keskmine ooteaeg - 101 ms</br>
 ## 3.test - Spike test
 ### Algseadistus
 ![](https://www.upload.ee/image/9304310/vrl3.PNG)
