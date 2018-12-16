@@ -6,7 +6,7 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Tulemused
 ![](https://www.upload.ee/image/9304308/vrl2.PNG)
 ### Kokkuvõte
-<br>Kasutajaid - 50</br>
+Kasutajaid - 50
 <br>Kestus - 3 min</br>
 <br>Keskmine ooteaeg - </br>
 <br>Keskmiselt tehti päringuid - </br>
@@ -16,7 +16,7 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Tulemused
 ![](https://www.upload.ee/image/9304373/vrl6.PNG)
 ### Kokkuvõte
-<br>Kasutajaid - 50</br>
+Kasutajaid - 50
 <br>Kestus - 3 min</br>
 <br>Keskmine ooteaeg - </br>
 <br>Keskmiselt tehti päringuid - </br>
@@ -26,7 +26,7 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Tulemused
 ![](https://www.upload.ee/image/9304341/vrl4.PNG)
 ### Kokkuvõte
-<br>Kasutajaid - 50</br>
+Kasutajaid - 50
 <br>Kestus - 3 min</br>
 <br>Keskmine ooteaeg - </br>
 <br>Keskmiselt tehti päringuid - </br>
@@ -36,7 +36,7 @@ Testimiseks kasutasime - https://loadimpact.com/
 ### Tulemused
 ![](https://www.upload.ee/image/9304405/vrl8.PNG)
 ### Kokkuvõte
-<br>Kasutajaid - 50</br>
+Kasutajaid - 50
 <br>Kestus - 3 min</br>
 <br>Keskmine ooteaeg - </br>
 <br>Keskmiselt tehti päringuid - </br>
